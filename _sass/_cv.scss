@@ -225,3 +225,19 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+// "Download PDF" link beside the page title
+.cv-pdf-link {
+  margin-top: 0.4rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 4px;
+  font-size: 1rem;
+  line-height: 1.4;
+
+  &:hover {
+    color: var(--global-card-bg-color);
+    background-color: var(--global-theme-color);
+    text-decoration: none;
+  }
+}

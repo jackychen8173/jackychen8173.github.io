@@ -14,6 +14,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write # to start the deploy workflow
 jobs:
   rendercv:
     name: RenderCV
@@ -52,7 +53,9 @@ jobs:
         with:
           name: RenderCV Output
           path: assets/rendercv/rendercv_output
-      - name: Push the changes
+      - name: Push the changes and publish them
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config --global user.name "${{ github.actor }}"
           git config --global user.email "${{ github.actor }}@users.noreply.github.com"
@@ -64,3 +67,5 @@ jobs:
           git commit -m "chore: render the latest CV"
           git pull --rebase
           git push
+          # a push made by a workflow does not start other workflows, so start the deploy here
+          gh workflow run deploy.yml --ref "${{ github.ref_name }}"
