@@ -3,7 +3,7 @@ layout: page
 title: Youth Data Explorer
 description: Interactive charts on Canadian youth for the Glocal Foundation
 img: assets/img/projects/glocal.png
-importance: 4
+importance: 6
 category: work
 github: https://github.com/jackychen8173/glocalproject
 ---

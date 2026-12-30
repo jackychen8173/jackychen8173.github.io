@@ -1,0 +1,14 @@
+{%- comment -%}
+  Prints a CV date range such as "Oct 2026 - Present".
+  Takes start and end as "YYYY-MM", "YYYY" or "Present". Years on their own are printed as they are.
+{%- endcomment -%}
+{%- assign start_text = include.start | append: '' | strip -%}
+{%- assign end_text = include.end | append: '' | strip | default: 'Present' -%}
+{%- if start_text contains '-' -%}
+  {%- assign start_text = start_text | slice: 0, 7 | append: '-01' | date: '%b %Y' -%}
+{%- endif -%}
+{%- if end_text contains '-' -%}
+  {%- assign end_text = end_text | slice: 0, 7 | append: '-01' | date: '%b %Y' -%}
+{%- endif -%}
+{{- start_text -}}
+{%- if start_text != end_text %} - {{ end_text }}{% endif -%}

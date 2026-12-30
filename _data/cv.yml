@@ -25,7 +25,7 @@ cv:
         url: https://www.bcit.ca/
         area: Applied Computing
         studyType: Master of Science
-        start_date: 2025
+        start_date: 2025-09
         end_date: Present
         highlights:
           - Focus on full-stack development, machine learning, and data analytics
@@ -35,8 +35,8 @@ cv:
         url: https://www.ubc.ca/
         area: Computer Science and Microbiology & Immunology
         studyType: Bachelor of Science
-        start_date: 2019
-        end_date: 2024
+        start_date: 2019-09
+        end_date: 2024-05
         highlights:
           - Combined major in Computer Science and Microbiology & Immunology
           - Bioinformatics research experience
@@ -54,7 +54,10 @@ cv:
           - Built an LLM agent on AWS Bedrock that vets career videos before they appear on the platform and records every decision
           - Built CI/CD test infrastructure (pytest, Vitest, Playwright, Docker Compose) on AWS CodeBuild with short-lived EC2 runners
           - Built the Playwright end-to-end test harness and raised portal API route test coverage from 66.5% to 80.6%
+          - Built a local stand-in for AWS Bedrock so AI features can be tested without keys, plus a replay suite that reports a pass rate for each one
+          - Built privacy protections for minors, including parent consent, an under-13 hold, and account deletion and export covering all student data
           - Cut the homepage payload from about 6 MB to 0.7 MB, and dashboard API requests from about 27 to under 10
+          - Review teammates' pull requests, verify tickets on staging and production, and onboard new volunteers
 
       - company: ScoutLocal
         position: Full-Stack Mobile App Developer Co-op Intern
@@ -66,6 +69,7 @@ cv:
           - A primary full-stack engineer across the mobile (React Native), web and admin apps, from frontend UI to Node.js APIs and the PostgreSQL schema
           - Built Scout, a conversational AI agent that separates deciding what to retrieve from the final recommendation
           - Designed hybrid search over listings and reviews, combining pgvector and full-text results
+          - Shipped an MCP server that lets AI agents use the platform's data, and a model layer that isn't tied to one AI provider
           - Managed deployment on Google Cloud Run and Vercel
 
       - company: IE Education
@@ -81,12 +85,13 @@ cv:
       - company: British Columbia Institute of Technology
         position: Student Research Assistant
         location: Burnaby, BC
-        start_date: 2026
+        start_date: 2026-02
         end_date: Present
         summary: Computational biology research on how leaf veins form.
         highlights:
           - Extended a C++ tissue simulator with 5 new reaction and transport classes for a published leaf vein model
           - Built a [browser-based simulator](https://jackychen8173.github.io/leaf-sim/) in TypeScript that matches the C++ model to about 3 parts per million on a test strip
+          - Generalized the model across multiple leaf geometries and developmental scenarios
           - Wrote a Python generator for tissue geometry and solver input files
 
       - company: Glocal Foundation of Canada
@@ -125,6 +130,7 @@ cv:
         highlights:
           - Kafka, an event-time Python processor and a WebSocket server feeding a React map
           - Load-tested at 5,000 clients with no errors on simulated feed data
+          - Rebuilds its state after a crash by replaying Kafka, with identical results in 10.7 seconds on simulated data
 
       - name: Indoor Visual Place Recognition
         url: /projects/5_indoor-vpr/
@@ -132,10 +138,31 @@ cv:
         highlights:
           - DINOv2 embeddings with FAISS search, compared with VGGT re-ranking on 1,880 test queries
 
+      - name: Applied AI Projects
+        url: /projects/7_applied-ai/
+        summary: Machine learning coursework at BCIT, mostly team projects.
+        highlights:
+          - Fine-tuned DistilBERT to sort about 25,000 tweets, raising macro F1 from 0.72 to 0.78 over the baseline
+          - Trained YOLO26n to detect blood cells, reaching 0.867 mAP@50
+          - Built a U-Net for flood mapping, raising test mIoU from 0.747 to 0.786 with a combined loss
+
       - name: Malware Detection
         summary: Team machine learning project.
         highlights:
           - Malware classification with LightGBM (F1 0.96, ROC-AUC 0.99)
+
+      - name: Habitually
+        url: /projects/8_habitually/
+        summary: Full-stack habit tracker.
+        highlights:
+          - REST API with accounts, streaks and analytics, and a React frontend with a 365-day heatmap
+          - Node.js, Express, PostgreSQL, React, Tailwind CSS
+
+      - name: Memory Tracker
+        url: /projects/9_memory-tracker/
+        summary: Java static analysis tool, built in a team of five at UBC.
+        highlights:
+          - Estimates memory use per branch and reports which inputs lead to the heaviest one
 
       - name: BC COVID-19 Dashboard
         url: /projects/6_covid-dashboard/
