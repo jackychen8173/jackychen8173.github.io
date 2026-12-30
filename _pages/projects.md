@@ -5,7 +5,6 @@ permalink: /projects/
 description: Software, research and data projects.
 nav: true
 nav_order: 3
-display_categories: [personal, work, research, school]
 horizontal: false
 ---
 

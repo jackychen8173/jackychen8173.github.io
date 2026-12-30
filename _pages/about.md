@@ -26,11 +26,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a **software engineer at Gigsup**, a Vancouver career-planning platform for high-school students, counsellors, parents and school admins. I'm also a **Master's student in Applied Computing at BCIT**, with a BSc in Computer Science and Microbiology & Immunology from UBC.
+I'm a **software engineer at [Gigsup](https://www.joingigsup.com)**, a Vancouver career-planning platform for high-school students, counsellors, parents and school admins. I'm also a **Master's student in Applied Computing at BCIT**, with a BSc in Computer Science and Microbiology & Immunology from UBC.
 
 I mostly build full-stack products, and features that use large language models. Recent work:
 
-- **Gigsup**: features in Next.js and FastAPI, an AI agent that vets career videos, and the platform's testing and CI/CD on AWS
+- **[Gigsup](https://www.joingigsup.com)**: features in Next.js and FastAPI, an AI agent that vets career videos, and the platform's testing and CI/CD on AWS
 - **[Notare](https://notarelearn.com)**: a tutoring platform I built and use with my own students, with an AI assistant whose feedback a tutor approves first
 - **[Leaf vein simulator](https://jackychen8173.github.io/leaf-sim/)**: a browser version of a plant biology model, from my research work at BCIT
 - **[Live Vancouver transit map](/projects/2_transit-map/)**: a streaming pipeline that shows late and bunched buses

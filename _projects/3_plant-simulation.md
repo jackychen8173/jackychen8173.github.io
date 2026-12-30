@@ -3,7 +3,7 @@ layout: page
 title: Leaf Vein Simulation
 description: Simulating how the hormone auxin patterns leaf veins, in C++ and in the browser
 img: assets/img/projects/leaf.png
-importance: 1
+importance: 3
 category: research
 github: https://github.com/jackychen8173/leaf-sim
 ---

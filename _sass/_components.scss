@@ -136,13 +136,30 @@ ul.task-list input[type="checkbox"] {
   }
 
   .card {
+    figure {
+      margin: 0;
+    }
+
     img {
       width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .card-title {
+      font-size: 1.35rem;
+    }
+
+    .project-category {
+      color: var(--global-text-color-light);
+      font-size: 0.8rem;
+      margin-bottom: 0.25rem;
     }
   }
 
   .col {
-    padding-bottom: 1rem;
+    padding-bottom: 1.75rem;
   }
 
   .grid-sizer,

@@ -3,7 +3,7 @@ layout: page
 title: BC COVID-19 Dashboard
 description: Two-page Power BI dashboard on BC public health data
 img: assets/img/projects/covid-overview.png
-importance: 3
+importance: 6
 category: personal
 github: https://github.com/jackychen8173/bc-covid-dashboard
 ---

@@ -2,7 +2,8 @@
 layout: page
 title: Indoor Visual Place Recognition
 description: Finding where you are inside a building from a single photo
-importance: 1
+img: assets/img/projects/indoor-vpr.png
+importance: 5
 category: school
 github: https://github.com/hyeonukim/IndoorLocalization
 ---
