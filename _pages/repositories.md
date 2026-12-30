@@ -2,46 +2,27 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+description: Selected public code. The rest is on my GitHub profile.
 nav: true
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
-
-## GitHub users
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
-
----
-
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
-
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
+<div class="row row-cols-1 row-cols-md-2">
+{% for item in site.data.repositories.github_repos %}
+  <div class="col mb-4">
+    <a href="https://github.com/{{ item.repo }}">
+      <div class="card h-100 hoverable">
+        <div class="card-body">
+          <h2 class="card-title h5">{{ item.repo | split: '/' | last }}</h2>
+          <p class="card-text">{{ item.description }}</p>
+          <p class="card-text"><small>{{ item.language }}</small></p>
+        </div>
+      </div>
+    </a>
   </div>
-
----
-
 {% endfor %}
-{% endif %}
-{% endif %}
-
-{% if site.data.repositories.github_repos %}
-
-## GitHub Repositories
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
 </div>
-{% endif %}
+
+{% for user in site.data.repositories.github_users %}
+[See everything on GitHub](https://github.com/{{ user }})
+{% endfor %}

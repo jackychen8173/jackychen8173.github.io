@@ -1,17 +1,16 @@
 cv:
   name: Jacky Chen
-  label: Software Developer & Data Analytics
+  label: Software Engineer
   email: jchen8173@gmail.com
   location: Vancouver, BC, Canada
   image: ""
-  summary: MSc Applied Computing student at BCIT specializing in full-stack development, machine learning, and data analytics. Seeking full-time opportunities starting December 2026.
-
+  summary: Software engineer at Gigsup and MSc Applied Computing student at BCIT. I build full-stack products and AI features, with a background in data analytics and scientific research.
 
   social_networks:
     - network: GitHub
       username: jackychen8173
     - network: LinkedIn
-      username: jacky-chen2024
+      username: jacky-chen8173
 
   address:
     city: Vancouver
@@ -27,9 +26,8 @@ cv:
         area: Applied Computing
         studyType: Master of Science
         start_date: 2025
-        end_date: 2026
+        end_date: Present
         highlights:
-          - Expected graduation December 2026
           - Focus on full-stack development, machine learning, and data analytics
 
       - institution: University of British Columbia (UBC)
@@ -44,17 +42,33 @@ cv:
           - Bioinformatics research experience
 
     Experience:
-      - company: Obodo Development Corp.
-        position: Mobile App Developer Co-op Intern
-        location: Vancouver, BC (Hybrid)
-        start_date: 2026-05
-        end_date: 2026-08
-        summary: 4-month Mitacs Business Strategy Internship focusing on full-stack mobile development with React Native.
+      - company: Gigsup
+        position: Software Engineer
+        location: Vancouver, BC
+        start_date: 2026-10
+        end_date: Present
+        summary: Career-planning platform for high-school students, counsellors, parents and school admins.
         highlights:
-          - Full-stack mobile application development
+          - Ship full-stack features in Next.js and FastAPI, including readiness checklists, a career wallet, application tracking and school roster import
+          - Built an LLM agent on AWS Bedrock that vets career videos before they appear on the platform and records every decision
+          - Built CI/CD test infrastructure (pytest, Vitest, Playwright, Docker Compose) on AWS CodeBuild with short-lived EC2 runners
+          - Built the Playwright end-to-end test harness and raised portal API route test coverage from 66.5% to 80.6%
+          - Cut the homepage payload from about 6 MB to 0.7 MB, and dashboard API requests from about 27 to under 10
+
+      - company: ScoutLocal
+        position: Full-Stack Mobile App Developer Co-op Intern
+        location: Vancouver, BC
+        start_date: 2026-05
+        end_date: 2026-09
+        summary: Local business discovery on mobile and web.
+        highlights:
+          - A primary full-stack engineer across the mobile (React Native), web and admin apps, from frontend UI to Node.js APIs and the PostgreSQL schema
+          - Built Scout, a conversational AI agent that separates deciding what to retrieve from the final recommendation
+          - Designed hybrid search over listings and reviews, combining pgvector and full-text results
+          - Managed deployment on Google Cloud Run and Vercel
 
       - company: IE Education
-        position: Junior Educator 
+        position: Junior Educator
         location: Vancouver, BC
         start_date: 2025-07
         end_date: Present
@@ -68,21 +82,22 @@ cv:
         location: Burnaby, BC
         start_date: 2026
         end_date: Present
-        summary: Computational biology research using plant tissue growth simulation.
+        summary: Computational biology research on how leaf veins form.
         highlights:
-          - Extended semicircular leaf model with auxin transport
-          - C++ and Python development with VirtualLeaf/Organism-Tissue Simulator
-          - Paraview visualization
-      
+          - Extended a C++ tissue simulator with 5 new reaction and transport classes for a published leaf vein model
+          - Built a [browser-based simulator](https://jackychen8173.github.io/leaf-sim/) in TypeScript that matches the C++ model to about 3 parts per million on a test strip
+          - Wrote a Python generator for tissue geometry and solver input files
+
       - company: Glocal Foundation of Canada
-        position: Data Analytics Specialist (CSJ)
-        location: Remote
+        position: Data Analytics Specialist Intern
+        location: Vancouver, BC
         start_date: 2025-05
-        end_date: 2025-08
-        summary: Data analytics internship analyzing youth-related datasets and creating visualizations for the GLOCAL Foundation
+        end_date: 2025-09
+        summary: Analyzed and visualized data on young people in Canada.
         highlights:
-          - Data cleaning and analysis with R
-          - Interactive visualizations with React and Plotly  
+          - Cleaned and transformed a dataset of more than 20,000 entries in R
+          - Built the [Youth Data Explorer](https://jackychen8173.github.io/glocalproject/) in React and Plotly.js
+          - Wrote documentation on the data workflow and dataset structure
 
       - company: Douglas College
         position: Student Research Assistant
@@ -93,68 +108,53 @@ cv:
         highlights:
           - RNA-seq data analysis
 
-
     Projects:
-      - name: TutorSpace
-        summary: Full-stack tutoring management platform with session scheduling, role-based authentication, and student tracking.
+      - name: Notare
+        url: https://notarelearn.com
+        summary: Tutoring platform I use in my own tutoring practice.
         highlights:
-          - Spring Boot backend with JWT authentication
-          - Next.js and React frontend
-          - PostgreSQL database with JPA
-        start_date: 2025
-        end_date: Present
+          - Tutor, student and admin roles, a lesson builder, self-marking quizzes and a shared calendar
+          - AI assistant with 35 tools, where data changes wait for tutor confirmation and feedback stays hidden until released
+          - Browser Java editor that runs student code in isolated microVMs
+          - Java, Spring Boot, PostgreSQL, Next.js, TypeScript
 
-      - name: Youth Data Explorer
-        summary: Interactive data visualization platform for GLOCAL Foundation of Canada.
+      - name: Live Vancouver Transit Map
+        url: /projects/2_transit-map/
+        summary: Streaming pipeline for TransLink bus data, with a live map of delays and bus bunching.
         highlights:
-          - React and Plotly for interactive charts
-          - R data pipeline processing
-          - Deployed on GitHub Pages
-        start_date: 2024
-        end_date: 2024
-
-      - name: BC COVID-19 Dashboard
-        summary: Public health data visualization dashboard using Power BI.
-        highlights:
-          - BCCDC open data integration
-          - Two-page interactive dashboard
-          - Time-series and regional analysis
-        start_date: 2024
-        end_date: 2024
+          - Kafka, an event-time Python processor and a WebSocket server feeding a React map
+          - Load-tested at 5,000 clients with no errors on simulated feed data
 
       - name: Indoor Visual Place Recognition
-        summary: Evaluation of DINOv2 for indoor place recognition tasks.
+        url: /projects/5_indoor-vpr/
+        summary: Team of three. I led the retrieval stage.
         highlights:
-          - Zero-shot retrieval with DINOv2
-          - PyTorch implementation
-          - NYC Indoor VPR dataset
-        start_date: 2024
-        end_date: 2024
+          - DINOv2 embeddings with FAISS search, compared with VGGT re-ranking on 1,880 test queries
+
+      - name: Malware Detection
+        summary: Team machine learning project.
+        highlights:
+          - Malware classification with LightGBM (F1 0.96, ROC-AUC 0.99)
+
+      - name: BC COVID-19 Dashboard
+        url: /projects/6_covid-dashboard/
+        summary: Two-page Power BI dashboard covering 399,490 reported cases from BCCDC open data.
 
     Skills:
       - name: Programming Languages
-        level: Advanced
-        keywords: "TypeScript, Python, Java, C++, SQL, R"
+        keywords: "Python, TypeScript, JavaScript, Java, SQL, C/C++, R"
 
       - name: Frontend Development
-        level: Advanced
-        keywords: "React, Next.js, Tailwind CSS, Bootstrap"
+        keywords: "React, Next.js, React Native, Tailwind CSS, Plotly.js"
 
-      - name: Backend Development
-        level: Advanced
-        keywords: "Spring Boot, Node.js, Express, PostgreSQL"
+      - name: Backend & Databases
+        keywords: "FastAPI, Node.js, Express, Spring Boot, PostgreSQL, MySQL, REST APIs"
 
-      - name: Data Science & ML
-        level: Intermediate
-        keywords: "PyTorch, scikit-learn, LightGBM, Pandas, NumPy"
+      - name: AI & Data
+        keywords: "AWS Bedrock, Claude API, RAG, pgvector, LangGraph, MCP, PyTorch, scikit-learn, LightGBM, pandas, Power BI"
 
-      - name: Data Analytics & Visualization
-        level: Advanced
-        keywords: "Power BI, Plotly, R, SQL, Data Pipelines"
-
-      - name: Tools & Technologies
-        level: Advanced
-        keywords: "Git, Docker, VS Code, Jupyter, Linux/WSL"
+      - name: Tools & Platforms
+        keywords: "Git, GitHub Actions, Docker, AWS, Google Cloud Run, Vercel, Playwright, pytest, Sentry, Linux"
 
     Languages:
       - name: English

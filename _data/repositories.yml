@@ -1,10 +1,28 @@
 github_users:
   - jackychen8173
 
-repo_description_lines_max: 2
-
 github_repos:
-- jackychen8173/glocalproject
-- jackychen8173/AppliedAIProjects
-- jackychen8173/bc-covid-dashboard
-- hyeonukim/IndoorLocalization
+  - repo: jackychen8173/leaf-sim
+    description: Leaf vein simulator that runs in the browser
+    language: TypeScript
+  - repo: jackychen8173/tissue-simulator
+    description: C++ plant tissue simulator, extended with a leaf vein patterning model
+    language: C++
+  - repo: jackychen8173/glocalproject
+    description: Youth Data Explorer for the Glocal Foundation of Canada
+    language: React
+  - repo: hyeonukim/IndoorLocalization
+    description: Indoor visual place recognition with DINOv2 and VGGT (team project)
+    language: Python
+  - repo: jackychen8173/AppliedAIProjects
+    description: Machine learning coursework, including DistilBERT, YOLO and U-Net (mostly team projects)
+    language: Python
+  - repo: jackychen8173/habit-tracker-frontend
+    description: Habitually, a habit tracker with streaks and a 365-day heatmap
+    language: React
+  - repo: jackychen8173/habit-tracker-backend
+    description: REST API for Habitually, with Express and PostgreSQL
+    language: Node.js
+  - repo: jackychen8173/bc-covid-dashboard
+    description: BC COVID-19 dashboard built from BCCDC open data
+    language: Power BI

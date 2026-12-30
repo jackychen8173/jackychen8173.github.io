@@ -3,9 +3,8 @@
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 email: jchen8173@gmail.com
 github_username: jackychen8173
-linkedin_username: jacky-chen2024  # add your LinkedIn username
-rss_icon: false  # set to false unless you have a blog
-cv_pdf: /assets/pdf/resume.pdf  # change filename when you upload your resume
+linkedin_username: jacky-chen8173
+# cv_pdf: /assets/pdf/resume.pdf # turn on after adding a resume PDF at this path
 # inspirehep_id: 1010907 # Inspire HEP author ID
 # rss_icon: true # comment this line to hide the RSS icon
 # scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID

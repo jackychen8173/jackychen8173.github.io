@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A collection of my software development, machine learning, and data analytics projects.
+description: Software, research and data projects.
 nav: true
 nav_order: 3
 display_categories: [personal, work, research, school]

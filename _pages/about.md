@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Full-Stack Developer & Data Analytics • MSc @ BCIT
+subtitle: Software Engineer at Gigsup • MSc student at BCIT
 
 profile:
   align: center
@@ -26,18 +26,19 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a **Master's student in Applied Computing at BCIT** with a background in Computer Science and Microbiology & Immunology from UBC.
+I'm a **software engineer at Gigsup**, a Vancouver career-planning platform for high-school students, counsellors, parents and school admins. I'm also a **Master's student in Applied Computing at BCIT**, with a BSc in Computer Science and Microbiology & Immunology from UBC.
 
-I specialize in **full-stack development** and **machine learning**, currently working on:
-- **TutorSpace**: A tutoring management platform built with Spring Boot, Next.js, and PostgreSQL
-- **Plant tissue growth simulation**: Computational biology research using C++ and the Tissue Simulator
-- **Machine learning projects**: Including malware detection with LightGBM (F1: 0.96, ROC-AUC: 0.99) and indoor visual place recognition with DINOv2
-- **Data visualization**: Interactive dashboards and analytics platforms using React, Plotly, and Power BI
+I mostly build full-stack products, and features that use large language models. Recent work:
 
-My experience spans **full-stack development** (React, TypeScript, Spring Boot), **data science and ML** (Python, PyTorch, scikit-learn, LightGBM), and **data analytics** (R, SQL, Power BI, data visualization). I've built production data dashboards including a BC COVID-19 public health dashboard and the Youth Data Explorer for GLOCAL Foundation.
+- **Gigsup**: features in Next.js and FastAPI, an AI agent that vets career videos, and the platform's testing and CI/CD on AWS
+- **[Notare](https://notarelearn.com)**: a tutoring platform I built and use with my own students, with an AI assistant whose feedback a tutor approves first
+- **[Leaf vein simulator](https://jackychen8173.github.io/leaf-sim/)**: a browser version of a plant biology model, from my research work at BCIT
+- **[Live Vancouver transit map](/projects/2_transit-map/)**: a streaming pipeline that shows late and bunched buses
 
-I bring a unique perspective combining software engineering, data analytics, and scientific research, with hands-on experience in data pipeline development, statistical analysis, and creating actionable insights from complex datasets.
+Before Gigsup, I was a full-stack co-op at ScoutLocal, where I built Scout, an AI assistant for finding local businesses, along with its search. In 2025 I built the [Youth Data Explorer](https://jackychen8173.github.io/glocalproject/) at the Glocal Foundation of Canada.
 
-I'm actively seeking **full-time opportunities** in full-stack, backend, ML engineering, or data analytics roles in Vancouver or remote.
+I use AI coding tools like Claude Code heavily, but I review every change myself and treat the result as my responsibility.
 
-When I'm not coding, you can find me tutoring students in math and science, playing soccer, or exploring new hobbies and interests.
+I'm open to software, AI and data roles in Vancouver or remote. The best ways to reach me are email and LinkedIn, linked below.
+
+When I'm not coding, you can find me tutoring students in math and computer science, playing soccer, or exploring new hobbies.
