@@ -9,6 +9,7 @@ on:
       - "assets/rendercv/design.yaml"
       - "assets/rendercv/locale.yaml"
       - "assets/rendercv/settings.yaml"
+      - ".github/scripts/cv_for_rendercv.py"
   workflow_call:
   workflow_dispatch:
 permissions:
@@ -42,7 +43,9 @@ jobs:
             echo "Missing RenderCV config file!"
             exit 1
           fi
-          rendercv render $cv_file --settings $settings
+          # cv.yml is written for the website, so give RenderCV a converted copy
+          python .github/scripts/cv_for_rendercv.py $cv_file .rendercv/cv.yml
+          rendercv render .rendercv/cv.yml --settings $settings
           rm assets/rendercv/rendercv_output/*.typ
       - name: Upload rendercv_output as an artifact
         uses: actions/upload-artifact@v4
@@ -53,6 +56,11 @@ jobs:
         run: |
           git config --global user.name "${{ github.actor }}"
           git config --global user.email "${{ github.actor }}@users.noreply.github.com"
-          git add -A
+          git add assets/rendercv/rendercv_output
+          if git diff --cached --quiet; then
+            echo "The CV has not changed."
+            exit 0
+          fi
           git commit -m "chore: render the latest CV"
+          git pull --rebase
           git push
